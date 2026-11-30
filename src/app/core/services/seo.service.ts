@@ -45,6 +45,20 @@ export class SeoService {
       property: 'og:url',
       content: `${this.baseUrl}${path}`
     });
+    this.meta.updateTag({
+      name: 'twitter:title',
+      content: title
+    });
+    
+    this.meta.updateTag({
+      name: 'twitter:description',
+      content: description
+    });
+    
+    this.meta.updateTag({
+      name: 'twitter:url',
+      content: `${this.baseUrl}${path}`
+    });
 
     this.updateCanonical(`${this.baseUrl}${path}`);
   }

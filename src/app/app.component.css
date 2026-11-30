@@ -1,3 +1,52 @@
 app-header {
     width: 100%;
 }
+
+.announcement-bar {
+  width: 100%;
+  padding: 11px 20px;
+  box-sizing: border-box;
+  background: #19323D;
+  color: #FFFFFF;
+  text-align: center;
+}
+
+.announcement-bar p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  font-size: 0.88rem;
+}
+
+.announcement-label {
+  color: #B9D0D9;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.announcement-bar a {
+  color: #FFFFFF;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: opacity 0.2s ease;
+}
+
+.announcement-bar a:hover {
+  opacity: 0.75;
+}
+
+@media (max-width: 520px) {
+  .announcement-bar {
+    padding: 12px 14px;
+  }
+
+  .announcement-bar p {
+    gap: 7px;
+    font-size: 0.8rem;
+  }
+}

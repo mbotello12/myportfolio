@@ -32,6 +32,12 @@ export const routes: Routes = [
         .then(m => m.ContactComponent)
   },
   {
+    path: 'landing-page-giveaway',
+    loadComponent: () =>
+      import('./pages/landing-page-giveaway/landing-page-giveaway.component')
+        .then(m => m.LandingPageGiveawayComponent)
+  },
+  {
     path: '**',
     redirectTo: ''
   }

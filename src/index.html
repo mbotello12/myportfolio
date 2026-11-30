@@ -1,7 +1,10 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <title>Small Business Websites & Digital Solutions | bot.Ello Development</title>
 
   <meta
@@ -10,59 +13,67 @@
   >
 
   <meta name="robots" content="index, follow">
-
   <link rel="canonical" href="https://botellodevelopment.com/">
 
+  <!-- Open Graph -->
   <meta property="og:site_name" content="bot.Ello Development">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
   <meta property="og:title" content="Small Business Websites & Digital Solutions | bot.Ello Development">
   <meta property="og:description" content="Practical websites and digital solutions that help small businesses connect with customers and work smarter.">
-  <meta property="og:image" content="https://botellodevelopment.com/assets/images/default.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
+  <meta property="og:image" content="https://botellodevelopment.com/assets/images/default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://botellodevelopment.com/">
-  
- 
-  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<!-- Twitter / X -->
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Small Business Websites & Digital Solutions | bot.Ello Development" />
-<meta
-  name="twitter:description"
-  content="Practical websites and digital solutions that help small businesses connect with customers and work smarter."
-/>
-<meta name="twitter:image" content="https://botellodevelopment.com/assets/images/default.png" />
-  <link rel="icon" type="image/png" href="favicon.png">
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Small Business Websites & Digital Solutions | bot.Ello Development">
+  <meta name="twitter:description" content="Practical websites and digital solutions that help small businesses connect with customers and work smarter.">
+  <meta name="twitter:image" content="https://botellodevelopment.com/assets/images/default.png">
+  <meta name="twitter:url" content="https://botellodevelopment.com/">
+
+  <link rel="icon" type="image/png" href="/favicon.png">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  >
+  <link
+    href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    rel="stylesheet"
+  >
+
+  <!-- Structured Data -->
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Matthew Botello",
-  "url": "https://botellodevelopment.com/",
-  "jobTitle": "Software Engineer",
-  "description": "Practical websites and digital solutions that help small businesses connect with customers and work smarter.",
-  "sameAs": [
-    "https://github.com/mbotello12",
-    "https://linkedin.com/in/matthew-botello"
-  ],
-  "knowsAbout": [
-    "Java",
-    "Spring Boot",
-    "Angular",
-    "TypeScript",
-    "JavaScript",
-    "REST APIs",
-    "PostgreSQL",
-    "Web Development"
-  ]
-}
-</script>
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Matthew Botello",
+    "url": "https://botellodevelopment.com/",
+    "jobTitle": "Software Engineer",
+    "description": "Practical websites and digital solutions that help small businesses connect with customers and work smarter.",
+    "sameAs": [
+      "https://github.com/mbotello12",
+      "https://linkedin.com/in/matthew-botello"
+    ],
+    "knowsAbout": [
+      "Java",
+      "Spring Boot",
+      "Angular",
+      "TypeScript",
+      "JavaScript",
+      "REST APIs",
+      "PostgreSQL",
+      "Web Development"
+    ]
+  }
+  </script>
 </head>
+
 <body class="mat-typography">
 
+  <!-- Netlify form detection -->
   <form
     name="contact"
     method="POST"
@@ -70,13 +81,34 @@
     data-netlify-honeypot="bot-field"
     hidden
   >
-      <input type="hidden" name="form-name" value="contact">
-      <input name="bot-field">
-      <input name="name">
-      <input name="email">
-      <input name="business">
-      <input name="service">
-      <textarea name="message"></textarea>
+    <input type="hidden" name="form-name" value="contact">
+    <input name="bot-field">
+    <input name="name">
+    <input name="email">
+    <input name="business">
+    <input name="service">
+    <textarea name="message"></textarea>
+  </form>
+
+  <!-- Giveaway form detection -->
+  <form
+    name="landing-page-giveaway"
+    method="POST"
+    data-netlify="true"
+    data-netlify-honeypot="bot-field"
+    hidden
+  >
+    <input type="hidden" name="form-name" value="landing-page-giveaway">
+    <input name="bot-field">
+    <input name="name">
+    <input name="businessName">
+    <input name="email">
+    <input name="phone">
+    <input name="location">
+    <input name="onlinePresence">
+    <textarea name="businessOverview"></textarea>
+    <textarea name="businessGoal"></textarea>
+    <input type="checkbox" name="marketingConsent" value="Yes">
   </form>
   <app-root></app-root>
 </body>
