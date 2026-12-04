@@ -3,13 +3,7 @@
   position: relative;
   overflow: hidden;
   padding: 105px 0 115px;
-  background:
-    linear-gradient(
-      115deg,
-      #F3F6F7 0%,
-      #F3F6F7 55%,
-      #EAF0F2 100%
-    );
+  background: var(--color-primary);
 }
 
 .hero-container {
@@ -30,7 +24,7 @@
   display: inline-flex;
   align-items: center;
   gap: 12px;
-  color: var(--color-primary);
+  color: var(--color-background);
   font-size: 0.76rem;
   font-weight: 700;
   letter-spacing: 1.8px;
@@ -45,17 +39,18 @@
   letter-spacing: -2.5px;
   line-height: 1.08;
   margin-bottom: 25px;
+  color: var(--color-surface);
 }
 
 .hero h1 span {
   display: block;
-  color: var(--color-primary);
+  color: var(--color-primary-dark);
 }
 
 .hero-description {
   max-width: 550px;
   font-size: 1.08rem;
-  color: var(--color-text);
+  color: var(--color-background);
   margin-bottom: 32px;
 }
 
@@ -79,7 +74,7 @@
 
 
 .hero-trust p {
-  color: var(--color-muted);
+  color: var(--color-primary-light);
   font-size: 0.83rem;
 }
 

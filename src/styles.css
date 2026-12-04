@@ -149,6 +149,26 @@ p {
   color: white;
 }
 
+.btn-hero {
+  background: var(--color-surface);
+  color: var(--color-primary);
+}
+
+.btn-hero:hover {
+  background: var(--color-primary-dark);
+  transform: translateY(-2px);
+  color: var(--color-primary-light);
+}
+
+.btn-hero-secondary {
+  background: transparent;
+  border: 1px solid var(--color-surface);
+  color: var(--color-surface);
+}
+.btn-hero-secondary:hover {
+  background: var(--color-surface);
+  color: var(--color-primary);
+}
 
 
 :focus-visible {

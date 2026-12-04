@@ -2,32 +2,40 @@
 /* HERO */
 
 .services-hero {
-  padding: 105px 0 90px;
-  background: var(--color-background);
+  padding: 115px 0 100px;
+  background: #F3F6F7;
+  position: relative;
+  overflow: hidden;
 }
 
 .services-hero-content {
   max-width: 850px;
+  position: relative;
+  z-index: 1;
+}
+
+.services-hero .section-eyebrow {
+  color: #416F83;
+  letter-spacing: 2px;
 }
 
 .services-hero h1 {
   margin-bottom: 24px;
   font-size: clamp(2.8rem, 6vw, 4.6rem);
   letter-spacing: -2px;
+  color: #19323D;
 }
 
-.services-hero h1 span,
-.service-content h2 span,
-.service-detail-content h2 span,
-.services-final-content h2 span {
+.services-hero h1 span {
   display: block;
-  color: var(--color-primary);
+  color: #416F83;
 }
 
 .services-hero-content > p {
   max-width: 680px;
-  color: var(--color-text);
+  color: #526873;
   font-size: 1.08rem;
+  line-height: 1.8;
 }
 
 .services-hero-actions {
@@ -42,7 +50,7 @@
   align-items: center;
   gap: 10px;
   margin-top: 30px;
-  color: var(--color-muted);
+  color: #526873;
   font-size: 0.85rem;
 }
 
@@ -50,7 +58,7 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--color-primary);
+  background: #416F83;
 }
 
 /* SERVICE NAVIGATION */

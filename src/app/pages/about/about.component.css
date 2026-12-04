@@ -3,7 +3,7 @@
 
 .about-hero {
   padding: 110px 0 100px;
-  background: var(--color-background);
+  background: var(--color-surface);
 }
 
 .about-hero-content {
@@ -51,7 +51,7 @@
 .about-story {
   padding-top: 100px;
   padding-bottom: 100px;
-  background: var(--color-surface);
+  background: var(--color-primary-light);
 }
 
 .about-story-grid {

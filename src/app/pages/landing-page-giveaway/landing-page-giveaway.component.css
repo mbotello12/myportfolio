@@ -24,7 +24,7 @@
 .giveaway-hero {
   padding: 110px 20px;
   text-align: center;
-  background: var(--color-background);
+  background: var(--color-surface);
   color: var(--color-primary);
 }
 
